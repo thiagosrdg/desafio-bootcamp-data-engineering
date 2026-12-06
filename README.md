@@ -1,7 +1,9 @@
 # ETL - Desafio Final do Bootcamp Data Engineering da AI/R Compass
 
 ETL da Verdejar, uma loja fictícia de hortifrúti. Os clientes e os pedidos vêm de uma API local paginada, e os produtos,
-de um CSV. Tudo vai para um PostgreSQL, com seis problemas de qualidade (A1 a A6) tratados e a carga reconciliada.
+de um CSV.  
+  
+Tudo vai para um PostgreSQL, com seis problemas de qualidade (A1 a A6) tratados e a carga reconciliada.
 Os dados são sintéticos.
 
 ## Requisitos

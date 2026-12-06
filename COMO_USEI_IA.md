@@ -138,7 +138,7 @@ A partir da Parte 1, deleguei cada parte do ETL inteira ao Claude Code (detalhes
 
 ### Parte 4: teste de reconciliação que não pegava o erro do float
 
-- **Falha:** Se a reconciliação usasse Decimal(preco) direto do float da API, sem o str(), nenhum teste falharia. O arredondamento final para 2 casas escondia o erro binário nos casos testados.
+- **Falha:** Se a reconciliação usasse Decimal(preco) direto do float da API, sem o str(), nenhum teste falharia. O arredondamento final para 2 casas escondia o erro nos casos testados.
 - **Como descobri:** No teste de mutação essa troca passou sem nenhum teste falhar.
 - **Retrabalho:** Novo caso com preço 2.675. Pelo float, Decimal(2.675) é 2.67499999... e arredonda para 2.67 e o certo é 2.68.
 - **Como validei:** Nova rodada de mutação, com os 7 erros da reconciliação pegos; pytest -q com 127 passed.
